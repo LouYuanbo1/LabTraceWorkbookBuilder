@@ -1,0 +1,24 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio local state
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime backups created next to the workbook
+*_backup_*.xls
+*_backup_*.xlsx
+*_backup_*.xlsm
+
+# Test and temporary files
+TestResults/
+*.log
+Thumbs.db
+Desktop.ini
+
+Data/
+Out/
